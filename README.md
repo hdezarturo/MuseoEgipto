@@ -4,6 +4,8 @@ Aplicación Android nativa (**Kotlin + Jetpack Compose**) para el Museo Interact
 
 > 📹 **Video demostrativo:** [`docs/demo.mp4`](docs/demo.mp4)
 
+
+
 ---
 
 ## Cumplimiento de la rúbrica
