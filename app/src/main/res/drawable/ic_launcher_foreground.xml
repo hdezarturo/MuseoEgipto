@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pirámide dorada bajo el disco solar de Ra -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFE9C46A"
+        android:pathData="M54,30 m-9,0 a9,9 0,1 1,18 0 a9,9 0,1 1,-18 0" />
+    <path android:fillColor="#FFB8860B" android:pathData="M54,42 L30,78 L54,78 Z" />
+    <path android:fillColor="#FFE9C46A" android:pathData="M54,42 L78,78 L54,78 Z" />
+    <path android:fillColor="#FF2A9D8F" android:pathData="M26,80 L82,80 L82,84 L26,84 Z" />
+</vector>
