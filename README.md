@@ -2,7 +2,7 @@
 
 Aplicación Android nativa (**Kotlin + Jetpack Compose**) para el Museo Interactivo de Arte del Antiguo Egipto. Recorre tres salas temáticas —**Vida cotidiana**, **Arquitectura** y **Arte**— con artículos adaptados a niños, adolescentes y adultos, imágenes de alta resolución, paisajes sonoros y música original, documentales en video, gestos táctiles con alternativas accesibles, audiodescripción de cada imagen y ajustes de texto y contraste.
 
-> 📹 **Video demostrativo:** (/docs/Mi video-5.mp4)
+> 📹 **Video demostrativo:** [`docs/Mi video-5.mp4`](docs/Mi video-5.mp4)
 
 
 
